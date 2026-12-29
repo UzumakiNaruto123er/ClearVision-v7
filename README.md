@@ -62,6 +62,85 @@ The supplied BetterDiscord and Vencord entry files currently import the official
 
 To test source changes made in this repository, build the project and load the generated CSS from your local build using your client mod's custom CSS/theme workflow. A fork-hosted installation URL requires a separately configured deployment of this fork's build output.
 
+## Using ClearVision
+
+ClearVision is designed to be customized after installation. You can use it with its default appearance or change its colors, background, fonts, and other settings.
+
+### 1. Choose a preset
+
+ClearVision includes several color presets, primarily designed for dark mode:
+
+| Preset | Color style |
+|---|---|
+| Sapphire | Blue |
+| Ruby | Red |
+| Amber | Orange |
+| Emerald | Green |
+| Amethyst | Purple / magenta |
+| Halloween | Festive orange |
+| Winter | Light blue |
+
+The active appearance also depends on Discord's selected theme (light, dark, darker, or midnight).
+
+### 2. Customize the theme
+
+Open the theme CSS file you installed and find the `:root` section near the top. Change the variables there, save the file, and reload or toggle the theme in Discord.
+
+Common settings include:
+
+| Variable | Controls |
+|---|---|
+| `--main-color` | Main accent color |
+| `--hover-color` | Accent hover color |
+| `--success-color` | Success color |
+| `--danger-color` | Danger color |
+| `--background-image` | Main Discord background |
+| `--background-position` | Background alignment |
+| `--background-size` | Background scaling |
+| `--background-attachment` | Scrolling or fixed background |
+| `--background-filter` | Background effects |
+| `--user-popout-image` | User profile popout background |
+| `--user-modal-image` | User profile modal background |
+| `--main-font` | Main interface font |
+| `--code-font` | Code block font |
+| `--home-icon` | Discord home icon |
+
+Example: change the accent to purple and use a custom background:
+
+```css
+:root {
+  --main-color: #9b59b6;
+  --hover-color: #804399;
+  --background-image: url("https://example.com/your-background.jpg");
+  --background-position: center;
+  --background-size: cover;
+}
+```
+
+Use an image URL that is publicly accessible over HTTPS. The comments in the theme file describe the available settings and their defaults. You can also use the [Customization](#customization) section below as a reference.
+
+### 3. Use the online theme
+
+If your client supports remote themes or custom CSS, you can use the official hosted ClearVision stylesheet:
+
+- [ClearVision v7 — main.css](https://clearvision.github.io/ClearVision-v7/main.css)
+- [ClearVision v7 — BetterDiscord integration](https://clearvision.github.io/ClearVision-v7/betterdiscord.css)
+- [ClearVision v7 — Vencord integration](https://clearvision.github.io/ClearVision-v7/vencord.css)
+
+For a remote setup, load the base stylesheet and the integration stylesheet for your client. Add your own `:root` variables through the client's custom CSS feature.
+
+**Fork note:** Those URLs are hosted by the original ClearVision project. They do not point to this fork's generated files. The repository's downloadable theme entry files also currently import those upstream URLs. To use changes made specifically in this fork, build the project and load the generated CSS from your own local or deployed copy.
+
+### 4. Use the theme editor
+
+The community-made [ClearVision v7 Theme Editor](https://therealjustsnow.github.io/v7-editor) provides a visual way to configure theme variables. It was created by [Snow](https://github.com/therealjustsnow).
+
+The editor is a separate community tool, not part of this repository. Check its output and compatibility before applying generated CSS.
+
+### 5. Plugins and compatibility
+
+ClearVision primarily themes Discord's interface; it does not guarantee custom styling for every plugin. The original project aims to address compatibility for widely used plugins where practical, but plugin updates and Discord interface changes can require separate fixes.
+
 ## Customization
 
 The theme's settings are defined in the client theme entry files. Edit the variables inside the `:root` block to change the appearance.
