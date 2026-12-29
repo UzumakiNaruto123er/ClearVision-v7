@@ -1,100 +1,147 @@
-[prettier-badge]: https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square
-[prettier-link]: https://github.com/prettier/prettier
-[release-badge]: https://img.shields.io/github/v/release/ClearVision/ClearVision-v7?include_prereleases&style=flat-square
-[release-link]: https://github.com/ClearVision/ClearVision-v7/releases
-[license-badge]: https://img.shields.io/github/license/ClearVision/ClearVision-v7?style=flat-square
-[license-link]: https://github.com/ClearVision/ClearVision-v7/blob/master/LICENSE
-[discord-badge]: https://discord.com/api/guilds/212324635356692500/widget.png?style=shield
-[discord-link]: https://clearvision.github.io/join
-[issues-badge]: https://img.shields.io/github/issues/ClearVision/ClearVision-v7?style=flat-square
-[issues-link]: https://github.com/ClearVision/ClearVision-v7/issues
-[prs-badge]: https://img.shields.io/github/issues-pr/ClearVision/ClearVision-v7?style=flat-square
-[prs-link]: https://github.com/ClearVision/ClearVision-v7/pulls
-[sass-badge]: https://img.shields.io/badge/Sass-CC6699.svg?style=flat-square&logo=sass&logoColor=white
-[sass-link]: https://sass-lang.com/
+# ClearVision v7 — Maintained Fork
+
+[![License](https://img.shields.io/github/license/UzumakiNaruto123er/ClearVision-v7?style=flat-square)](LICENSE)
+[![Sass](https://img.shields.io/badge/style-Sass-CC6699?style=flat-square&logo=sass&logoColor=white)](https://sass-lang.com/)
+[![Upstream](https://img.shields.io/badge/upstream-ClearVision%2FClearVision--v7-5865F2?style=flat-square)](https://github.com/ClearVision/ClearVision-v7)
+
+A personal, maintained fork of **[ClearVision v7](https://github.com/ClearVision/ClearVision-v7)**, the customizable Discord theme for BetterDiscord and Vencord.
+
+This repository tracks upstream ClearVision while providing a place to maintain and test fork-specific changes independently.
+
+> **Fork status:** The `master` branch was synchronized with upstream and is currently identical to the upstream branch. No independent code changes or Discord compatibility fixes are claimed yet.
+
+## What ClearVision provides
+
+- Customizable accent, status, and channel colors.
+- Configurable app, user popout, and user modal backgrounds.
+- Light and dark appearance variants.
+- Adjustable background shading, positioning, sizing, and filters.
+- Custom font and home icon settings.
+- Sass source files and separate BetterDiscord/Vencord integration styles.
+
+## Screenshots
 
 <div align="center">
-
-# ClearVision v7
-
-[![code style: prettier][prettier-badge]][prettier-link]
-[![Language: Sass][sass-badge]][sass-link]
-[![License][license-badge]][license-link]
-[![Discord Server][discord-badge]][discord-link]
-[![Issues][issues-badge]][issues-link]
-[![Pull Requests][prs-badge]][prs-link]
-
-![v6 Sapphire](https://raw.githubusercontent.com/ClearVision/ClearVision-v7/refs/heads/master/screenshots/treatment-3.jpg)
-
+  <img src="https://raw.githubusercontent.com/ClearVision/ClearVision-v7/master/screenshots/treatment-3.jpg" alt="ClearVision v7 theme preview" width="850">
 </div>
 
-### Presets
-List of presets available. All primarily for dark mode
-- Sapphire - Darkish blue | Art: https://www.deviantart.com/kuldarleement/art/Stellar-collision-397866757 ; https://www.deviantart.com/kuldarleement/ ; http://www.kuldarleement.eu/  
-- Ruby - Red | Art: https://www.deviantart.com/artistmef/art/Follow-the-path-279366207 ; https://www.deviantart.com/artistmef/  
-- Amber - Orange | Art: https://www.deviantart.com/chromamancer/art/War-March-201045286 ; https://www.furaffinity.net/view/5408230 ; https://www.furaffinity.net/user/chromamancer/  
-- Emerald - Green | Art: Work from "Guild Wars" or "Guild Wars 2" ; http://www.kekaiart.com/guild-wars-2.html ; http://www.kekaiart.com/uploads/5/4/7/6/5476798/7976137_orig.jpg ; http://www.kekaiart.com/t  
-- Amethyst - Magenta | Art (tinted purple): https://www.deviantart.com/vityar83/art/gulls-149920115 ; https://www.deviantart.com/vityar83  
-- Halloween - Orange, for festivity | Art: https://www.deviantart.com/unidcolor/art/Halloween-2014-491224711 ; https://www.deviantart.com/unidcolor/  
-- Winter - Light blue, for festivity | Art: https://wall.alphacoders.com/big.php?i=114938 ; unknown artist.
+## Supported clients
 
-Goals:
-- Supports visual refresh - New UI with new chat input & new UI with old chat input
-- Supports both light and dark, along with dark variants
-- Supports saturation setting
-- Uses smallest css target possible
-- Plugin support in extra files for respective client mods
+- [BetterDiscord](https://betterdiscord.app/)
+- [Vencord](https://vencord.dev/)
 
-## Theme Editor
+Compatibility depends on the current Discord client and the relevant client mod. Discord frequently changes its interface, so compatibility should be verified against the Discord build you use. This fork does not claim that every Discord update or third-party plugin is supported.
 
-You can enjoy the new theme editor exclusively for ClearVision v7 by [Snow](https://github.com/therealjustsnow)
+## Installation
 
-[ClearVisionv7 Theme Editor](https://therealjustsnow.github.io/v7-editor)
+### BetterDiscord
 
+1. Download `ClearVision-v7-BetterDiscord.theme.css` from this repository.
+2. Place it in:
 
-## Installing
+   ```text
+   %appdata%\betterdiscord\themes
+   ```
 
-Note: ClearVision doesn't actively support plugins (as in, we don't seek out and actively theme fixes to every new plugin). However, when a plugin is widely used, we try our best to stay compatible.
+3. Open Discord's **User Settings → Themes** and enable ClearVision.
 
-**For BD and Vencord:**
+### Vencord
 
-Download the theme file from [our official support server](https://clearvision.github.io/join), [the BetterDiscord Website](https://betterdiscord.app/theme/ClearVision) or [releases](https://github.com/ClearVision/ClearVision-v6/releases) and move it into your injector's themes folder:
+1. Download `ClearVision-v7-Vencord.css` from this repository.
+2. Place it in:
 
-- BetterDiscord: `%appdata%\betterdiscord\themes`
-- Vencord: `%appdata%\vencord\themes`
+   ```text
+   %appdata%\vencord\themes
+   ```
 
-**For using the theme online:**
+3. Open Discord's **User Settings → Themes** and enable ClearVision.
 
-There are multiple ways to do this if your client offers using an online version. The suggested two are `https://clearvision.github.io/ClearVision-v7/main.css` or `https://raw.githubusercontent.com/ClearVision/ClearVision-v7/master/ClearVision-v7.theme.css`
+### Important: hosted stylesheets
 
-For customizing the theme from there, you'll want to use custom css and add any variables you'd like to change. It should look something like this:
+The supplied BetterDiscord and Vencord entry files currently import the official ClearVision-hosted base and client-integration stylesheets from `clearvision.github.io`. Therefore, installing those files does **not** automatically make Discord load locally built CSS from this fork.
 
-```
+To test source changes made in this repository, build the project and load the generated CSS from your local build using your client mod's custom CSS/theme workflow. A fork-hosted installation URL requires a separately configured deployment of this fork's build output.
+
+## Customization
+
+The theme's settings are defined in the client theme entry files. Edit the variables inside the `:root` block to change the appearance.
+
+Example:
+
+```css
 :root {
-	--main-color: red;
-	--hover-color: yellow;
+  --main-color: #2780e6;
+  --hover-color: #1e63b3;
+  --success-color: #43b581;
+  --danger-color: #982929;
+
+  --background-image: url("https://example.com/background.jpg");
+  --background-position: center;
+  --background-size: cover;
 }
 ```
 
-## Building from source
+Use direct HTTPS image URLs for background images. The source comments document the available variables and their default values.
 
-To build the theme from source, first install npm from the dependencies below, then you can run `pnpm install` to install all missing dependencies and `pnpm run build` to compile the theme into the `/public` folder.
+## Build from source
 
-### Dependencies
+### Requirements
 
-- [NodeJS/npm](https://nodejs.org/)
-- [pnpm](https://www.npmjs.com/package/pnpm)
-- [sass](https://www.npmjs.com/package/sass)
-- [PostCSS Autoprefixer](https://www.npmjs.com/package/autoprefixer)
-- [PostCSS CLI](https://www.npmjs.com/package/postcss-cli)
+- [Node.js](https://nodejs.org/) and npm
+- [pnpm](https://pnpm.io/)
+- Git
 
-## Contributing
+The repository uses Sass and PostCSS to compile and prefix the theme stylesheets.
 
-Run `pnpm run test` to compile the theme.
+### Install dependencies
 
-The `main.css` file builds to the `/test` directory, which can then be copied into your client mod's Custom CSS or placed in the themes folder and enabled in settings. Just make sure any other themes are disabled for testing.
+```bash
+pnpm install
+```
 
-## Support
-[Join our discord server](https://discord.gg/dHaSxn3) and post in our support channel if you need additional help!
+### Build all outputs
 
-<small>_If you feel you have been unfairly punished, you can [join the appeal server](https://discord.gg/Yz7tkHbpcv). Note that if your appeal has been denied, you will not be able to join._</small>
+```bash
+pnpm run build
+```
+
+The build scripts generate:
+
+| Output | Purpose |
+|---|---|
+| `public/` | Compressed CSS output |
+| `public-unminified/` | Expanded, readable CSS output |
+| Repository root / `dist` build targets | Additional distribution stylesheets |
+
+### Compile and test source styles
+
+```bash
+pnpm run test
+```
+
+This compiles the source and distribution styles into the `test/` directory. It is a compilation check, not an automated test of Discord runtime compatibility.
+
+### Other scripts
+
+```bash
+pnpm run build-addons
+pnpm run format
+```
+
+- `build-addons` compiles the addon styles.
+- `format` formats repository files with Prettier.
+
+## Upstream and maintenance
+
+- **This fork:** [UzumakiNaruto123er/ClearVision-v7](https://github.com/UzumakiNaruto123er/ClearVision-v7)
+- **Original project:** [ClearVision/ClearVision-v7](https://github.com/ClearVision/ClearVision-v7)
+- **Upstream releases:** [ClearVision v7 releases](https://github.com/ClearVision/ClearVision-v7/releases)
+- **Upstream issues:** [ClearVision issues](https://github.com/ClearVision/ClearVision-v7/issues)
+
+Upstream changes are incorporated into this fork as they are reviewed. Fork-specific changes should be documented here and kept separate from claims about the original project's features.
+
+## Credits and license
+
+ClearVision is created and maintained by the **ClearVision Team** and its contributors. This repository is a fork; it does not claim original authorship of the upstream theme.
+
+The project is distributed under the [Apache License 2.0](LICENSE). See the license file for the terms governing use, modification, and redistribution.
